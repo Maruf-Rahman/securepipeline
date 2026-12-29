@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "artifact": "synthetic-failure-v0.1",
+  "gates": {
+    "unit-tests": {"status": "pass", "reference": "fixture:unit-test-report"},
+    "secret-scan": {"status": "error", "reference": "fixture:scanner-unavailable"},
+    "code-review": {"status": "skipped", "reference": "fixture:review-missing"},
+    "artifact-integrity": {"status": "pass", "reference": "fixture:checksum-record"}
+  },
+  "findings": {"critical": 0, "high": 2, "medium": 0, "low": 0, "informational": 0}
+}

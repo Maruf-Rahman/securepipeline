@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "required_gates": ["unit-tests", "secret-scan", "dependency-scan", "code-review", "artifact-integrity"],
+  "max_findings": {"critical": 0, "high": 0, "medium": 3}
+}
